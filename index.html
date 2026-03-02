@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehicle Telemetry Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🚗 Vehicle Telemetry Dashboard</h1>
+
+    <!-- Create Vehicle -->
+    <div class="card">
+        <h2>Create Vehicle</h2>
+        <input type="text" id="vin" placeholder="VIN">
+        <input type="text" id="model" placeholder="Model">
+        <button onclick="createVehicle()">Create Vehicle</button>
+        <p id="vehicleResult"></p>
+    </div>
+
+    <!-- Submit Telemetry -->
+    <div class="card">
+        <h2>Submit Telemetry</h2>
+        <input type="text" id="vehicleId" placeholder="Vehicle ID">
+        <input type="number" id="speed" placeholder="Speed">
+        <input type="number" id="engineTemperature" placeholder="Engine Temperature">
+        <input type="number" id="batteryVoltage" placeholder="Battery Voltage">
+        <input type="number" id="fuelLevel" placeholder="Fuel Level">
+        <button onclick="submitTelemetry()">Submit Telemetry</button>
+        <p id="telemetryResult"></p>
+    </div>
+
+    <!-- View Telemetry -->
+    <div class="card">
+        <h2>View Recent Telemetry</h2>
+        <input type="text" id="viewVehicleId" placeholder="Vehicle ID">
+        <button onclick="getTelemetry()">Get Telemetry</button>
+        <table id="telemetryTable">
+            <thead>
+                <tr>
+                    <th>Speed</th>
+                    <th>Engine Temp</th>
+                    <th>Battery</th>
+                    <th>Fuel</th>
+                    <th>Recorded At</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
